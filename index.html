@@ -2,22 +2,907 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Beauty Guide</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beauty Guide</title>
+
+<style>
+:root {
+  --bg: #F5EEE7;
+  --card: #FFFAF5;
+  --accent: #A78065;
+  --text: #49382F;
+  --muted: #927B6D;
+  --border: #DDCDBF;
+  --selected: #E8D6C6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.guide {
+  max-width: 760px;
+  margin: auto;
+  padding: 28px 20px;
+}
+
+.brand {
+  text-align: center;
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(28px, 5vw, 38px);
+  font-weight: normal;
+  text-align: center;
+  line-height: 1.2;
+  margin: 0 0 12px;
+}
+
+.subtitle {
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.progress {
+  display: flex;
+  gap: 7px;
+  margin: 25px 0;
+}
+
+.progress span {
+  flex: 1;
+  height: 4px;
+  border-radius: 20px;
+  background: var(--border);
+  transition: background .3s;
+}
+
+.progress span.active {
+  background: var(--accent);
+}
+
+.counter {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+.question {
+  font-size: clamp(23px, 4vw, 30px);
+  font-weight: 600;
+  line-height: 1.3;
+  margin: 0 0 20px;
+}
+
+.option {
+  display: flex;
+  align-items: stretch;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  margin-bottom: 14px;
+  overflow: hidden;
+  transition: background .2s, border .2s;
+}
+
+.option.selected {
+  background: var(--selected);
+  border-color: var(--accent);
+}
+
+.choose {
+  flex: 7;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 15px;
+  text-align: left;
+  background: none;
+  border: none;
+  color: var(--text);
+}
+
+.option-name {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.option-description {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+  margin-top: 5px;
+}
+
+.radio {
+  width: 19px;
+  height: 19px;
+  flex: 0 0 19px;
+  border: 1.5px solid var(--accent);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  color: transparent;
+}
+
+.selected .radio {
+  background: var(--accent);
+  color: white;
+}
+
+.example {
+  flex: 3;
+  min-width: 76px;
+  max-width: 150px;
+  padding: 12px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background: transparent;
+  border: none;
+  border-left: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 12px;
+  transition: background .2s;
+}
+
+.example:hover {
+  background: rgba(167,128,101,.09);
+}
+
+.example svg {
+  width: 23px;
+  height: 23px;
+  stroke: var(--accent);
+}
+
+.navigation {
+  display: flex;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.btn {
+  flex: 1;
+  border: 1px solid var(--accent);
+  border-radius: 12px;
+  background: var(--accent);
+  color: white;
+  padding: 14px 18px;
+  font-size: 15px;
+  transition: opacity .2s;
+}
+
+.btn:disabled {
+  opacity: .4;
+  cursor: default;
+}
+
+.btn.secondary {
+  background: transparent;
+  border-color: var(--border);
+  color: var(--muted);
+}
+
+.result {
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--card);
+  margin: 20px 0;
+}
+
+.result-row {
+  padding: 13px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.result-row:last-child {
+  border: none;
+}
+
+.result-label {
+  color: var(--muted);
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.result-value {
+  font-family: Georgia, serif;
+  font-size: 22px;
+}
+
+.note {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Всплывающее окно */
+
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(49,35,26,.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.modal[hidden] {
+  display: none;
+}
+
+.modal-content {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  max-height: 92vh;
+  overflow-y: auto;
+  background: var(--card);
+  border-radius: 22px;
+  padding: 25px;
+  animation: appear .2s ease-out;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.close {
+  position: absolute;
+  right: 12px;
+  top: 10px;
+  width: 35px;
+  height: 35px;
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  font-size: 27px;
+}
+
+.modal-caption {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+.modal-title {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  font-size: 27px;
+  padding-right: 20px;
+  margin: 0 0 18px;
+}
+
+.modal-image {
+  width: 100%;
+  max-height: 280px;
+  object-fit: contain;
+  border-radius: 12px;
+  background: var(--bg);
+  display: block;
+}
+
+.modal-image[hidden],
+.image-placeholder[hidden] {
+  display: none;
+}
+
+.image-placeholder {
+  padding: 32px 20px;
+  text-align: center;
+  background: var(--selected);
+  color: var(--muted);
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+.modal-description {
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 18px 0;
+}
+
+.modal-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+@media (max-width: 600px) {
+  .guide {
+    padding: 22px 14px;
+  }
+
+  .choose {
+    padding: 15px 11px;
+    gap: 9px;
+  }
+
+  .option-name {
+    font-size: 15px;
+  }
+
+  .option-description {
+    font-size: 12px;
+  }
+
+  .modal {
+    align-items: flex-end;
+    padding: 0;
+  }
+
+  .modal-content {
+    max-height: 94vh;
+    max-width: none;
+    border-radius: 22px 22px 0 0;
+    padding: 24px 18px;
+  }
+
+  .example {
+    min-width: 76px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+</style>
 </head>
-<body style="background:#faf6f1; font-family:Arial; text-align:center; padding:30px; color:#49382f;">
 
-  <h1>Beauty Guide</h1>
-  <p>Подбери свой идеальный тон</p>
+<body>
 
-  <button
-    style="background:#a78065; color:white; padding:15px 30px; border:0; border-radius:12px; font-size:16px; cursor:pointer;"
-    onclick="document.getElementById('result').textContent='Отлично! Интерактивность работает!'">
-    Нажми на меня
-  </button>
+<main class="guide">
+  <div class="brand">PERSONAL BEAUTY GUIDE</div>
 
-  <p id="result"></p>
+  <h1>Найди свой идеальный тон</h1>
+
+  <div class="subtitle">
+    Три шага к твоему тональному крему
+  </div>
+
+  <div id="app"></div>
+</main>
+
+<div class="modal" id="modal" hidden>
+
+  <section class="modal-content"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title">
+
+    <button class="close"
+      id="close-modal"
+      aria-label="Закрыть">×</button>
+
+    <div class="modal-caption">
+      ВИЗУАЛЬНАЯ ПОДСКАЗКА
+    </div>
+
+    <h2 class="modal-title" id="modal-title"></h2>
+
+    <img class="modal-image"
+      id="modal-image"
+      alt=""
+      hidden>
+
+    <div class="image-placeholder"
+      id="image-placeholder">
+      Здесь будет фотография-пример
+    </div>
+
+    <div class="modal-description"
+      id="modal-description"></div>
+
+    <div class="modal-buttons">
+
+      <button class="btn"
+        id="select-example">
+        Выбрать этот вариант
+      </button>
+
+      <button class="btn secondary"
+        id="dismiss-example">
+        Всё понятно
+      </button>
+
+    </div>
+
+  </section>
+</div>
+
+<script>
+
+const questions = [
+
+  {
+    title: "Как ведёт себя твоя кожа?",
+    category: "Тип кожи",
+
+    options: [
+
+      {
+        name: "Сухая",
+        short: "Стянутость и шелушения",
+
+        description:
+          "После умывания часто появляется ощущение стянутости. Могут быть заметны сухие участки и шелушения. Хочется нанести увлажняющий крем. Ориентируйся не только на внешний вид, но и на ощущения кожи в течение дня.",
+
+        image: "images/dry.jpg"
+      },
+
+      {
+        name: "Нормальная / комбинированная",
+        short: "Комфортная кожа или блеск в Т-зоне",
+
+        description:
+          "Нормальная кожа обычно чувствует себя комфортно. При комбинированном типе жирный блеск чаще появляется на лбу, носу и подбородке, а щёки остаются нормальными или сухими.",
+
+        image: "images/combination.jpg"
+      },
+
+      {
+        name: "Жирная",
+        short: "Выраженный жирный блеск",
+
+        description:
+          "В течение дня жирный блеск появляется на большей части лица. Поры могут быть более заметными. При этом состояние кожи может меняться в зависимости от ухода и окружающей среды.",
+
+        image: "images/oily.jpg"
+      }
+
+    ]
+  },
+
+  {
+    title: "Какое покрытие ты предпочитаешь?",
+    category: "Плотность покрытия",
+
+    options: [
+
+      {
+        name: "Лёгкое",
+        short: "Максимально естественный вид",
+
+        description:
+          "Лёгкое покрытие освежает лицо и слегка выравнивает тон. Веснушки, естественная текстура кожи и некоторые несовершенства остаются видимыми.",
+
+        image: "images/light.jpg"
+      },
+
+      {
+        name: "Среднее",
+        short: "Ровный тон и маскировка покраснений",
+
+        description:
+          "Среднее покрытие помогает выровнять тон, скрыть небольшие покраснения и несовершенства, сохраняя достаточно естественный вид кожи.",
+
+        image: "images/medium.jpg"
+      },
+
+      {
+        name: "Плотное",
+        short: "Максимальная маскировка несовершенств",
+
+        description:
+          "Плотное покрытие позволяет максимально перекрыть пигментацию, выраженные покраснения и другие цветовые несовершенства кожи.",
+
+        image: "images/full.jpg"
+      }
+
+    ]
+  },
+
+  {
+    title: "Какой финиш тебе нравится?",
+    category: "Финиш",
+
+    options: [
+
+      {
+        name: "Матовый",
+        short: "Бархатистая кожа без блеска",
+
+        description:
+          "Матовый финиш приглушает отражение света и создаёт эффект бархатистой кожи без выраженного сияния.",
+
+        image: "images/matte.jpg"
+      },
+
+      {
+        name: "Сияющий",
+        short: "Эффект свежей, сияющей кожи",
+
+        description:
+          "Сияющий финиш мягко отражает свет, создавая эффект свежей, ухоженной кожи с естественным сиянием.",
+
+        image: "images/glow.jpg"
+      }
+
+    ]
+  }
+
+];
+
+/* Здесь позже добавим каталог визажиста.
+   Ключи соответствуют трём выбранным ответам. */
+
+const products = {};
+
+let step = 0;
+let answers = [null, null, null];
+let activeExample = null;
+let previousFocus = null;
+
+const app = document.getElementById("app");
+const modal = document.getElementById("modal");
+
+const imageIcon = `
+<svg viewBox="0 0 24 24"
+  fill="none"
+  stroke-width="1.5"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  aria-hidden="true">
+  <rect x="3" y="3" width="18" height="18" rx="3"/>
+  <circle cx="8.5" cy="8.5" r="1.5"/>
+  <path d="m21 15-5-5L5 21"/>
+</svg>`;
+
+function render() {
+
+  let html = `<div class="progress">`;
+
+  for (let i = 0; i < 3; i++) {
+    html += `<span class="${i <= step ? "active" : ""}"></span>`;
+  }
+
+  html += `</div>`;
+
+  if (step < 3) {
+
+    const q = questions[step];
+
+    html += `
+      <div class="counter">
+        ШАГ ${step + 1} ИЗ 3
+      </div>
+
+      <h2 class="question">${q.title}</h2>
+    `;
+
+    q.options.forEach((option, i) => {
+
+      const selected = answers[step] === i;
+
+      html += `
+        <div class="option ${selected ? "selected" : ""}">
+
+          <button type="button"
+            class="choose"
+            aria-pressed="${selected}"
+            onclick="chooseAnswer(${i})">
+
+            <span class="radio">✓</span>
+
+            <span>
+              <span class="option-name">
+                ${option.name}
+              </span>
+
+              <span class="option-description"
+                style="display:block">
+                ${option.short}
+              </span>
+            </span>
+
+          </button>
+
+          <button type="button"
+            class="example"
+            aria-label="Посмотреть пример: ${option.name}"
+            onclick="openExample(${i})">
+
+            ${imageIcon}
+            <span>Пример</span>
+
+          </button>
+
+        </div>
+      `;
+
+    });
+
+    html += `<div class="navigation">`;
+
+    if (step > 0) {
+      html += `
+        <button class="btn secondary"
+          onclick="goBack()">
+          Назад
+        </button>
+      `;
+    }
+
+    html += `
+      <button class="btn"
+        onclick="goNext()"
+        ${answers[step] === null ? "disabled" : ""}>
+
+        ${step === 2 ? "Получить подборку" : "Продолжить"}
+
+      </button>
+      </div>
+    `;
+
+  } else {
+
+    html += `
+      <div class="counter">ТВОЙ РЕЗУЛЬТАТ</div>
+
+      <h2 class="question">
+        Твоя формула идеального тона
+      </h2>
+
+      <div class="result">
+    `;
+
+    questions.forEach((q, i) => {
+
+      html += `
+        <div class="result-row">
+          <div class="result-label">
+            ${q.category}
+          </div>
+          <div class="result-value">
+            ${q.options[answers[i]].name}
+          </div>
+        </div>
+      `;
+
+    });
+
+    html += `</div>`;
+
+    const key = answers.join("-");
+    const recommended = products[key] || [];
+
+    html += `
+      <h2 class="question">
+        Твоя персональная подборка
+      </h2>
+    `;
+
+    if (recommended.length > 0) {
+
+      recommended.forEach(product => {
+        html += `<div class="result">${product}</div>`;
+      });
+
+    } else {
+
+      html += `
+        <p class="note">
+          Здесь будет подборка тональных кремов
+          от визажиста, соответствующая твоим ответам.
+        </p>
+      `;
+
+    }
+
+    html += `
+      <p class="note">
+        После выбора подходящей формулы
+        важно правильно подобрать оттенок.
+      </p>
+
+      <div class="navigation">
+
+        <button class="btn secondary"
+          onclick="goBack()">
+          Назад
+        </button>
+
+        <button class="btn"
+          onclick="restart()">
+          Пройти заново
+        </button>
+
+      </div>
+    `;
+
+  }
+
+  app.innerHTML = html;
+
+}
+
+function chooseAnswer(index) {
+  if (step >= 3) return;
+  answers[step] = index;
+  render();
+  const buttons = app.querySelectorAll(".choose");
+  if (buttons[index]) buttons[index].focus();
+}
+
+function goNext() {
+  if (step < 3 && answers[step] !== null) {
+    step++;
+    render();
+  }
+}
+
+function goBack() {
+  if (step > 0) {
+    step--;
+    render();
+  }
+}
+
+function restart() {
+  answers = [null, null, null];
+  step = 0;
+  render();
+}
+
+function openExample(index) {
+
+  activeExample = index;
+  previousFocus = document.activeElement;
+
+  const option = questions[step].options[index];
+
+  document.getElementById("modal-title")
+    .textContent = option.name;
+
+  document.getElementById("modal-description")
+    .textContent = option.description;
+
+  const image = document.getElementById("modal-image");
+
+  const placeholder =
+    document.getElementById("image-placeholder");
+
+  image.hidden = true;
+  placeholder.hidden = false;
+
+  image.onload = function() {
+    image.hidden = false;
+    placeholder.hidden = true;
+  };
+
+  image.onerror = function() {
+    image.hidden = true;
+    placeholder.hidden = false;
+  };
+
+  image.alt = "Визуальный пример: " + option.name;
+  image.src = option.image;
+
+  modal.hidden = false;
+  document.body.style.overflow = "hidden";
+
+  document.getElementById("close-modal").focus();
+
+}
+
+function closeExample() {
+
+  modal.hidden = true;
+  document.body.style.overflow = "";
+
+  activeExample = null;
+
+  if (previousFocus && previousFocus.isConnected) {
+    previousFocus.focus();
+  }
+
+}
+
+document.getElementById("close-modal")
+  .addEventListener("click", closeExample);
+
+document.getElementById("dismiss-example")
+  .addEventListener("click", closeExample);
+
+document.getElementById("select-example")
+  .addEventListener("click", function() {
+
+    if (activeExample !== null) {
+      const index = activeExample;
+      closeExample();
+      chooseAnswer(index);
+    }
+
+  });
+
+modal.addEventListener("click", function(event) {
+  if (event.target === modal) {
+    closeExample();
+  }
+});
+
+document.addEventListener("keydown", function(event) {
+
+  if (modal.hidden) return;
+
+  if (event.key === "Escape") {
+    closeExample();
+  }
+
+  if (event.key === "Tab") {
+
+    const controls = modal.querySelectorAll("button");
+    const first = controls[0];
+    const last = controls[controls.length - 1];
+
+    if (event.shiftKey &&
+        document.activeElement === first) {
+      event.preventDefault();
+      last.focus();
+    }
+
+    if (!event.shiftKey &&
+        document.activeElement === last) {
+      event.preventDefault();
+      first.focus();
+    }
+
+  }
+
+});
+
+render();
+
+</script>
 
 </body>
 </html>
+
