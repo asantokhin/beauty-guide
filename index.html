@@ -357,6 +357,25 @@ h1 {
   display: none;
 }
 
+.example-figure {
+  margin: 0;
+}
+
+.example-figure:has(.example-caption:not([hidden])) .modal-image {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+.example-caption {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+  text-align: center;
+}
+
 .image-placeholder {
   padding: 32px 20px;
   text-align: center;
@@ -453,10 +472,13 @@ h1 {
 
     <h2 class="modal-title" id="modal-title"></h2>
 
-    <img class="modal-image"
-      id="modal-image"
-      alt=""
-      hidden>
+    <figure class="example-figure">
+      <img class="modal-image"
+        id="modal-image"
+        alt=""
+        hidden>
+      <figcaption class="example-caption" id="example-caption" hidden></figcaption>
+    </figure>
 
     <div class="image-placeholder"
       id="image-placeholder">
@@ -504,7 +526,8 @@ const questions = [
         description:
           "После умывания часто появляется ощущение стянутости. Могут быть заметны сухие участки и шелушения. Хочется нанести увлажняющий крем. Ориентируйся не только на внешний вид, но и на ощущения кожи в течение дня.",
 
-        image: "images/dry.jpg"
+        image: "images/dry.webp",
+        imageCaption: "Сухая кожа · мелкое шелушение на щеках"
       },
 
       {
@@ -514,7 +537,8 @@ const questions = [
         description:
           "Нормальная кожа обычно чувствует себя комфортно. При комбинированном типе жирный блеск чаще появляется на лбу, носу и подбородке, а щёки остаются нормальными или сухими.",
 
-        image: "images/combination.jpg"
+        image: "images/combination.webp",
+        imageCaption: "Пример комбинированной кожи · блеск в Т-зоне, щёки менее блестящие"
       },
 
       {
@@ -524,7 +548,8 @@ const questions = [
         description:
           "В течение дня жирный блеск появляется на большей части лица. Поры могут быть более заметными. При этом состояние кожи может меняться в зависимости от ухода и окружающей среды.",
 
-        image: "images/oily.jpg"
+        image: "images/oily.webp",
+        imageCaption: "Жирная кожа · блеск на лбу, носу и щеках"
       }
 
     ]
@@ -893,6 +918,12 @@ function openExample(index) {
       : `${option.description} ${unavailableReason(step)}`;
 
   const image = document.getElementById("modal-image");
+  const caption = document.getElementById("example-caption");
+  caption.hidden = true;
+  caption.textContent = option.imageCaption
+    ? `Учебная иллюстрация · ${option.imageCaption}`
+    : "";
+
 
   const placeholder =
     document.getElementById("image-placeholder");
@@ -902,6 +933,7 @@ function openExample(index) {
 
   image.onload = function() {
     image.hidden = false;
+    caption.hidden = !option.imageCaption;
     placeholder.hidden = true;
   };
 
@@ -910,7 +942,7 @@ function openExample(index) {
     placeholder.hidden = false;
   };
 
-  image.alt = "Визуальный пример: " + option.name;
+  image.alt = option.imageCaption || `Визуальный пример: ${option.name}`;
   image.src = option.image;
 
   modal.hidden = false;
