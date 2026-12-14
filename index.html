@@ -245,6 +245,11 @@ h1 {
   margin: 20px 0;
 }
 
+.recommendation-copy {
+  margin: 14px 0 0;
+  line-height: 1.5;
+}
+
 .result-row {
   padding: 13px 0;
   border-bottom: 1px solid var(--border);
@@ -639,6 +644,18 @@ const imageIcon = `
   <path d="m21 15-5-5L5 21"/>
 </svg>`;
 
+function renderProductCard(product) {
+  const name = escapeHtml(product.name ?? "Название уточняется");
+  const image = product.image
+    ? `<img class="product-image" src="${escapeHtml(product.image)}"
+        alt="${name}" width="600" height="800" loading="lazy">`
+    : "";
+  const content = product.recommendation
+    ? `<p class="recommendation-copy">${escapeHtml(product.recommendation)}</p>`
+    : `<div>${name}</div>`;
+  return `<div class="result">${image}${content}</div>`;
+}
+
 function render() {
 
   let html = `<div class="progress">`;
@@ -764,23 +781,17 @@ function render() {
       product.combinations.some(combination => matchesPrefix(combination, answers))
     );
 
+    const foundation = recommended.filter(product => !product.recommendation);
+    const correctors = recommended.filter(product => product.recommendation);
+
     html += `
       <h2 class="question">
         Твоя персональная подборка
       </h2>
     `;
 
-    if (recommended.length > 0) {
-
-      recommended.forEach(product => {
-        const name = escapeHtml(product.name ?? "Название уточняется");
-        const image = product.image
-          ? `<img class="product-image" src="${escapeHtml(product.image)}"
-              alt="${name}" width="600" height="800" loading="lazy">`
-          : "";
-        html += `<div class="result">${image}<div>${name}</div></div>`;
-      });
-
+    if (foundation.length > 0) {
+      html += foundation.map(renderProductCard).join("");
     } else {
 
       html += `
@@ -798,13 +809,18 @@ function render() {
         важно правильно подобрать оттенок.
       </p>
 
-      <section aria-labelledby="recommendation-title">
-        <h2 class="question" id="recommendation-title">Рекомендация</h2>
-        ${recommended.filter(product => product.recommendation).map(product =>
-          `<p class="note">${escapeHtml(product.recommendation)}</p>`
-        ).join("")}
-      </section>
+    `;
 
+    if (correctors.length > 0) {
+      html += `
+        <section aria-labelledby="recommendation-title">
+          <h2 class="question" id="recommendation-title">Рекомендация</h2>
+          ${correctors.map(renderProductCard).join("")}
+        </section>
+      `;
+    }
+
+    html += `
       <div class="navigation">
 
         <button class="btn secondary"
