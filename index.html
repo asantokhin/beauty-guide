@@ -130,6 +130,26 @@ h1 {
   color: var(--text);
 }
 
+.choose:disabled {
+  cursor: default;
+}
+
+.choose:disabled .radio {
+  border-color: var(--muted);
+}
+
+.choose:disabled .option-name {
+  color: var(--muted);
+}
+
+.product-image {
+  display: block;
+  width: min(100%, 300px);
+  height: auto;
+  border-radius: 12px;
+  margin: 0 auto;
+}
+
 .option-name {
   font-size: 16px;
   font-weight: 500;
@@ -458,6 +478,10 @@ h1 {
   </section>
 </div>
 
+<script type="application/json" id="catalog">
+[{"name":"MAC Strobe Dewy Skin Tint","combinations":[[0,0,1]],"image":"cards/foundation-001.webp"},{"name":"LIC Healthy Strobe","combinations":[[0,0,1]],"image":"cards/foundation-002.webp"},{"name":"Sisley Phyto-Hydra Teint","combinations":[[0,0,1]],"image":"cards/foundation-003.webp"},{"name":"Chanel Les Beiges Water-Fresh Complexion Touch","combinations":[[0,0,1]],"image":"cards/foundation-004.webp"},{"name":"Dolce & Gabbana Blueberry Nutri-Tint","combinations":[[0,0,1]],"image":"cards/foundation-005.webp"},{"name":"Charlotte Tilbury Beautiful Skin Foundation","combinations":[[0,0,1]],"image":"cards/foundation-006.webp"},{"name":"Manly PRO Wonder Skin Glowing Foundation","combinations":[[0,0,1]],"image":"cards/foundation-007.webp"},{"name":"Jane Iredale HydroPure Tinted Serum","combinations":[[0,0,1]],"image":"cards/foundation-008.webp"},{"name":"Paese Long Cover Fluid","combinations":[[0,1,1]],"image":"cards/foundation-009.webp"},{"name":"Korolkova Mineral BB Cream","combinations":[[0,1,1]],"image":"cards/foundation-010.webp"},{"name":null,"combinations":[[0,1,1]],"image":null},{"name":"Missha M Perfect Cover BB Cream EX","combinations":[[0,1,1]],"image":"cards/foundation-012.webp"},{"name":"Paese DD Cream Daily Defense","combinations":[[0,1,1]],"image":"cards/foundation-013.webp"},{"name":"RINK Hydrating Tinted Serum","combinations":[[1,0,1]],"image":"cards/foundation-014.webp"},{"name":"Armani Luminous Silk Foundation","combinations":[[1,0,1]],"image":"cards/foundation-015.webp"},{"name":"L’Oréal Paris Accord Parfait Nude","combinations":[[1,0,1]],"image":"cards/foundation-016.webp"},{"name":"Guerlain Terracotta Le Teint Glow","combinations":[[1,0,1],[1,1,1],[1,2,1]],"image":"cards/foundation-017.webp"},{"name":"Sisley Phyto-Teint Nude","combinations":[[1,0,1]],"image":"cards/foundation-018.webp"},{"name":"Givenchy Prisme Libre Glow Serum Foundation","combinations":[[1,1,0],[1,2,0]],"image":"cards/foundation-019.webp"},{"name":"LIC Soft Velvet Foundation","combinations":[[1,1,0],[1,2,0]],"image":"cards/foundation-020.webp"},{"name":"Clinique Even Better Clinical Foundation","combinations":[[1,1,0],[1,2,0]],"image":"cards/foundation-021.webp"},{"name":"Guerlain Terracotta Le Teint","combinations":[[1,1,0],[1,2,0]],"image":"cards/foundation-022.webp"},{"name":"Elian Russia Silk Obsession","combinations":[[1,1,0],[1,2,0]],"image":"cards/foundation-023.webp"},{"name":"L’Oréal Paris Accord Parfait","combinations":[[1,1,0],[1,2,0]],"image":"cards/foundation-024.webp"},{"name":"Shikstudio Velvet Cover","combinations":[[1,1,0],[1,2,0]],"image":"cards/foundation-025.webp"},{"name":"Clarins Skin Illusion Full Coverage","combinations":[[1,1,0],[1,2,0],[2,1,0]],"image":"cards/foundation-026.webp"},{"name":"Shiseido Synchro Skin Self-Refreshing Foundation","combinations":[[1,1,0],[1,2,0]],"image":"cards/foundation-027.webp"},{"name":"Erborian Super BB","combinations":[[1,1,0],[1,2,0]],"image":"cards/foundation-028.webp"},{"name":"Manly PRO Enchanted Skin","combinations":[[1,1,1],[1,2,1]],"image":"cards/foundation-029.webp"},{"name":"Kevyn Aucoin The Etherealist Skin Illuminating Foundation","combinations":[[1,1,1],[1,2,1]],"image":"cards/foundation-030.webp"},{"name":"Dior Forever Skin Glow","combinations":[[1,1,1],[1,2,1]],"image":"cards/foundation-031.webp"},{"name":"Clarins Skin Illusion","combinations":[[1,1,1],[1,2,1]],"image":"cards/foundation-032.webp"},{"name":"Physicians Formula The Healthy Foundation","combinations":[[1,1,1],[1,2,1]],"image":"cards/foundation-033.webp"},{"name":"NARS Light Reflecting","combinations":[[1,1,1],[1,2,1]],"image":"cards/foundation-034.webp"},{"name":"Dr.Jart+ Premium Beauty Balm","combinations":[[1,1,1],[1,2,1]],"image":"cards/foundation-035.webp"},{"name":"Lancôme Teint Miracle","combinations":[[1,1,1],[1,2,1]],"image":"cards/foundation-037.webp"},{"name":"Yves Saint Laurent All Hours Glow Foundation","combinations":[[1,1,1],[1,2,1]],"image":"cards/foundation-038.webp"},{"name":"MAC Studio Waterweight SPF 30 Foundation","combinations":[[2,0,0]],"image":"cards/foundation-059.webp"},{"name":"Eveline Liquid Control","combinations":[[2,0,0]],"image":"cards/foundation-060.webp"},{"name":"Luxvisage Aqua Veil Hyaluron Complex","combinations":[[2,0,0]],"image":"cards/foundation-061.webp"},{"name":"Vivienne Sabó Shakefoundation","combinations":[[2,0,0]],"image":"cards/foundation-062.webp"},{"name":"Yves Saint Laurent All Hours Foundation","combinations":[[2,1,0]],"image":"cards/foundation-063.webp"},{"name":"Clinique Even Better Makeup","combinations":[[2,1,0]],"image":"cards/foundation-065.webp"},{"name":"Influence Beauty Skinvolution Matte","combinations":[[2,1,0]],"image":"cards/foundation-066.webp"},{"name":"Art-Visage Cover Face","combinations":[[2,1,0]],"image":"cards/foundation-067.webp"},{"name":"Lancôme Teint Idole Ultra Wear","combinations":[[2,2,0]],"image":"cards/foundation-068.webp"},{"name":"Dolce & Gabbana Everlast Foundation","combinations":[[2,2,0]],"image":"cards/foundation-069.webp"},{"name":"Sisley Phyto-Teint Perfection","combinations":[[2,2,0]],"image":"cards/foundation-070.webp"},{"name":"Kiko Milano Full Coverage 2-in-1","combinations":[[2,2,0]],"image":"cards/foundation-071.webp"}]
+</script>
+
 <script>
 
 const questions = [
@@ -571,10 +595,29 @@ const questions = [
 
 ];
 
-/* Здесь позже добавим каталог визажиста.
-   Ключи соответствуют трём выбранным ответам. */
+const products = JSON.parse(document.getElementById("catalog").textContent);
+const combinations = products.flatMap(product => product.combinations);
 
-const products = {};
+function matchesPrefix(combination, prefix) {
+  return prefix.every((answer, index) => combination[index] === answer);
+}
+
+function isAvailable(question, option) {
+  const prefix = [...answers.slice(0, question), option];
+  return combinations.some(combination => matchesPrefix(combination, prefix));
+}
+
+function unavailableReason(question) {
+  if (question === 1) return "Для этого типа кожи нет средств с таким покрытием.";
+  if (question === 2) return "Для выбранного типа кожи и покрытия нет средств с таким финишем.";
+  return "Для этого типа кожи пока нет средств в каталоге.";
+}
+
+function escapeHtml(value) {
+  return value.replace(/[&<>"']/g, character => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+  })[character]);
+}
 
 let step = 0;
 let answers = [null, null, null];
@@ -621,6 +664,7 @@ function render() {
     q.options.forEach((option, i) => {
 
       const selected = answers[step] === i;
+      const available = isAvailable(step, i);
 
       html += `
         <div class="option ${selected ? "selected" : ""}">
@@ -628,6 +672,7 @@ function render() {
           <button type="button"
             class="choose"
             aria-pressed="${selected}"
+            ${available ? "" : `disabled aria-describedby="unavailable-${i}"`}
             onclick="chooseAnswer(${i})">
 
             <span class="radio">✓</span>
@@ -641,6 +686,10 @@ function render() {
                 style="display:block">
                 ${option.short}
               </span>
+              ${available ? "" : `<span class="option-description"
+                id="unavailable-${i}" style="display:block">
+                ${unavailableReason(step)}
+              </span>`}
             </span>
 
           </button>
@@ -711,8 +760,9 @@ function render() {
 
     html += `</div>`;
 
-    const key = answers.join("-");
-    const recommended = products[key] || [];
+    const recommended = products.filter(product =>
+      product.combinations.some(combination => matchesPrefix(combination, answers))
+    );
 
     html += `
       <h2 class="question">
@@ -723,7 +773,12 @@ function render() {
     if (recommended.length > 0) {
 
       recommended.forEach(product => {
-        html += `<div class="result">${product}</div>`;
+        const name = escapeHtml(product.name ?? "Название уточняется");
+        const image = product.image
+          ? `<img class="product-image" src="${escapeHtml(product.image)}"
+              alt="${name}" width="600" height="800" loading="lazy">`
+          : "";
+        html += `<div class="result">${image}<div>${name}</div></div>`;
       });
 
     } else {
@@ -765,15 +820,20 @@ function render() {
 }
 
 function chooseAnswer(index) {
-  if (step >= 3) return;
+  if (step >= questions.length || !isAvailable(step, index)) return;
   answers[step] = index;
+  for (let next = step + 1; next < answers.length; next++) {
+    if (answers[next] !== null && !isAvailable(next, answers[next])) {
+      answers[next] = null;
+    }
+  }
   render();
   const buttons = app.querySelectorAll(".choose");
   if (buttons[index]) buttons[index].focus();
 }
 
 function goNext() {
-  if (step < 3 && answers[step] !== null) {
+  if (step < 3 && answers[step] !== null && isAvailable(step, answers[step])) {
     step++;
     render();
   }
@@ -798,12 +858,16 @@ function openExample(index) {
   previousFocus = document.activeElement;
 
   const option = questions[step].options[index];
+  const available = isAvailable(step, index);
+  document.getElementById("select-example").disabled = !available;
 
   document.getElementById("modal-title")
     .textContent = option.name;
 
   document.getElementById("modal-description")
-    .textContent = option.description;
+    .textContent = available
+      ? option.description
+      : `${option.description} ${unavailableReason(step)}`;
 
   const image = document.getElementById("modal-image");
 
@@ -879,7 +943,7 @@ document.addEventListener("keydown", function(event) {
 
   if (event.key === "Tab") {
 
-    const controls = modal.querySelectorAll("button");
+    const controls = modal.querySelectorAll("button:not(:disabled)");
     const first = controls[0];
     const last = controls[controls.length - 1];
 
