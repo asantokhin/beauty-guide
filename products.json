@@ -34,12 +34,8 @@
     ],
     "shops": [
       {
-        "name": "Яндекс Маркет",
-        "url": "https://market.yandex.ru/card/lic-tint-tonalnyy-dlya-litsa-s-effektom-siyaniya-healthy-strobe-skin-tint-02-bezhevyy-lik/4610984449"
-      },
-      {
-        "name": "Ozon",
-        "url": "https://www.ozon.ru/product/lic-tint-tonalnyy-dlya-litsa-s-effektom-siyaniya-healthy-strobe-skin-tint-02-bezhevyy-lik-2494239332/"
+        "name": "РИВ ГОШ",
+        "url": "https://rivegauche.ru/product/lic-healthy-strobe-skin-tint-02-bezhevyy"
       }
     ]
   },
@@ -56,8 +52,8 @@
     ],
     "shops": [
       {
-        "name": "Sisley",
-        "url": "https://www.sisley-paris.ru/catalog/phyto-hydra-teint-164041.html"
+        "name": "РИВ ГОШ",
+        "url": "https://rivegauche.ru/product/sisley-phyto-hydra-teint-spf-15-1-svetlo-bezheviy"
       }
     ]
   },
@@ -74,12 +70,8 @@
     ],
     "shops": [
       {
-        "name": "Ozon",
-        "url": "https://www.ozon.ru/product/chanel-tonalnyy-flyuid-tint-les-beiges-water-fresh-complexion-touch-b20-20-ml-1528303176/"
-      },
-      {
-        "name": "Яндекс Маркет",
-        "url": "https://market.yandex.ru/card/chanel-tonalnyy-flyuid-les-beiges-water-fresh-complexion-touch-ottenok-bd01-20-ml/5832326242"
+        "name": "РИВ ГОШ",
+        "url": "https://rivegauche.ru/product/tonalnyy-krem-chanel-touche-de-teint-3"
       }
     ]
   },
@@ -96,12 +88,12 @@
     ],
     "shops": [
       {
-        "name": "ЛЭТУАЛЬ",
-        "url": "https://www.letu.ru/product/dolce-gabbana-uvlazhnyayushchii-tonalnyi-krem-blueberry-nutri-tint/161000627/sku/176700770"
+        "name": "РИВ ГОШ",
+        "url": "https://rivegauche.ru/product/dolce--gabbana-blueberry-nutri-tint-spf-20-pa-16n-light-medium"
       },
       {
-        "name": "РИВ ГОШ",
-        "url": "https://rivegauche.ru/product/dolce--gabbana-blueberry-nutri-tint-spf-20-pa-1n-light"
+        "name": "ЛЭТУАЛЬ",
+        "url": "https://www.letu.ru/product/dolce-gabbana-tonalnyi-krem-uvlazhnyayushchii-blueberry-nutri-tint/180000259/sku/195700283"
       }
     ]
   },
@@ -118,12 +110,8 @@
     ],
     "shops": [
       {
-        "name": "Яндекс Маркет",
-        "url": "https://market.yandex.ru/card/charlotte-tilbury-tonalnoye-sredstvo-beautiful-skin-1-neutral/103201881802"
-      },
-      {
-        "name": "Ozon",
-        "url": "https://www.ozon.ru/product/charlotte-tilbury-tonalnyy-krem-4-neutral-charlotte-s-beautiful-skin-foundation-30-ml-3727145077/"
+        "name": "ЛЭТУАЛЬ",
+        "url": "https://www.letu.ru/product/charlotte-tilbury-tonalnoe-sredstvo-charlotte-s-beautiful-skin/159500234/sku/175200539"
       }
     ]
   },
@@ -142,10 +130,6 @@
       {
         "name": "Золотое Яблоко",
         "url": "https://goldapple.ru/19000252771-glowing-foundation-wonder-skin"
-      },
-      {
-        "name": "Яндекс Маркет",
-        "url": "https://market.yandex.ru/card/siyayushchaya-tonalnaya-osnova-wonder-skin-ws6-manly-pro/102688046981"
       }
     ]
   },
@@ -160,12 +144,7 @@
         1
       ]
     ],
-    "shops": [
-      {
-        "name": "Jane Iredale",
-        "url": "https://www.jane-iredale.ru/janeiredale/HydroPure_Tinted_Serum_ot/"
-      }
-    ]
+    "shops": []
   },
   {
     "id": "foundation-009",
@@ -180,12 +159,8 @@
     ],
     "shops": [
       {
-        "name": "Paese",
-        "url": "https://www.paeserussia.com/kollektsii/dlya-litsa/tonalnyy-krem/tonalnyy-krem-long-cover-fluid-paese-/"
-      },
-      {
-        "name": "Яндекс Маркет",
-        "url": "https://market.yandex.ru/card/tonalnyy-krem-long-cover-fluid-paese-15-30-ml-paese/5019789842"
+        "name": "Золотое Яблоко",
+        "url": "https://goldapple.ru/99000190852-paese-long-cover"
       }
     ]
   },
@@ -200,12 +175,7 @@
         1
       ]
     ],
-    "shops": [
-      {
-        "name": "Korolkova",
-        "url": "https://korolkovabeauty.com/product/uvlazhnyayuschij-tonalnyj-vv-krem-basic/"
-      }
-    ]
+    "shops": []
   },
   {
     "id": "foundation-011",
@@ -226,10 +196,6 @@
       {
         "name": "Золотое Яблоко",
         "url": "https://goldapple.ru/19000317389-radiant-complexion"
-      },
-      {
-        "name": "Ozon",
-        "url": "https://www.ozon.ru/product/yu-r-korrektiruyushchiy-sss-krem-yu-r-ccc-cream-light-spf50-192513692/"
       }
     ]
   },
@@ -246,12 +212,12 @@
     ],
     "shops": [
       {
-        "name": "Ozon",
-        "url": "https://www.ozon.ru/product/tonalnyy-bb-krem-missha-m-perfect-cover-ex-idealnoe-pokrytie-spf42-pa-ton-23-50-ml-1919906520/"
+        "name": "ЛЭТУАЛЬ",
+        "url": "https://www.letu.ru/product/missha-bb-krem-dlya-litsa-idealnoe-pokrytie-spf-42-pa-perfect-cover-ex/161700096/sku/177200538"
       },
       {
-        "name": "Яндекс Маркет",
-        "url": "https://market.yandex.ru/card/missha-m-perfect-cover-bb-cream-ex-tonalnyy-bb-krem-idealnoye-pokrytiye-spf42pa-ton-21-20-ml-1-sht/4299820572"
+        "name": "Золотое Яблоко",
+        "url": "https://goldapple.ru/9481900001-perfect-coverage-bb-cream"
       }
     ]
   },
@@ -266,16 +232,7 @@
         1
       ]
     ],
-    "shops": [
-      {
-        "name": "Paese",
-        "url": "https://www.paeserussia.com/kollektsii/dlya-litsa/tonalnyy-krem/tonalnyy-dd-cream-zashchitnyy-dnevnoy-paese/"
-      },
-      {
-        "name": "Яндекс Маркет",
-        "url": "https://market.yandex.ru/card/paese-tonalnyy-krem-dlya-litsa-dd-cream-zashchitnyy-dnevnoy-30-ml-1n/102034341199"
-      }
-    ]
+    "shops": []
   },
   {
     "id": "foundation-014",
@@ -294,12 +251,12 @@
         "url": "https://rivegauche.ru/product/rink-hydrating-tinted-serum-01-light"
       },
       {
-        "name": "Золотое Яблоко",
-        "url": "https://goldapple.ru/19000235367-hydrating-tinted-serum"
+        "name": "ЛЭТУАЛЬ",
+        "url": "https://www.letu.ru/product/rink-tonalnyi-krem-na-osnove-uvlazhnyayushchei-syvorotki-hydration-tinted-serum/155400294/sku/170800471"
       },
       {
-        "name": "RINK",
-        "url": "https://rinkbeauty.com/product/tonalnyj-krem-na-osnove-uvlazhnyayushhej-syvorotki-rink-hydrating-tinted-serum-15-ml/"
+        "name": "Золотое Яблоко",
+        "url": "https://goldapple.ru/19000235367-hydrating-tinted-serum"
       }
     ]
   },
@@ -316,12 +273,12 @@
     ],
     "shops": [
       {
-        "name": "Ozon",
-        "url": "https://www.ozon.ru/product/zhidkaya-tonalnaya-osnova-giorgio-armani-luminous-silk-foundation-30-ml-1-3491129669/"
+        "name": "ЛЭТУАЛЬ",
+        "url": "https://www.letu.ru/product/giorgio-armani-tonalnyi-krem-luminous-silk/154500189"
       },
       {
-        "name": "Яндекс Маркет",
-        "url": "https://market.yandex.ru/card/tonalnyy-krem-giorgio-armani-luminous-silk-foundation/4544917089"
+        "name": "РИВ ГОШ",
+        "url": "https://rivegauche.ru/product/tonalnyy-krem-giorgio-armani-luminous-silk-14"
       }
     ]
   },
@@ -340,10 +297,6 @@
       {
         "name": "РИВ ГОШ",
         "url": "https://rivegauche.ru/product/loreal-accord-parfait-nude-0-5-2-very-light"
-      },
-      {
-        "name": "Ozon",
-        "url": "https://www.ozon.ru/product/l-oreal-paris-gialuronovaya-tonalnaya-syvorotka-dlya-litsa-accord-parfait-nude-ton-2-3-30-ml-1652907920/"
       }
     ]
   },
@@ -372,10 +325,6 @@
       {
         "name": "РИВ ГОШ",
         "url": "https://rivegauche.ru/product/guerlain-terracotta-le-teint-glow-1-c-kholodnyy"
-      },
-      {
-        "name": "VisageHall",
-        "url": "https://visagehall.ru/catalog/makiyazh/litso/tonalnye-sredstva/tonalnoe-sredstvo-terracotta-le-teint-glow.00312922/"
       }
     ]
   },
@@ -396,12 +345,8 @@
         "url": "https://www.letu.ru/product/sisley-tonalnoe-sredstvo-flyuid-phyto-teint-nude-foundation/176500117/sku/192300174"
       },
       {
-        "name": "Sisley",
-        "url": "https://www.sisley-paris.ru/catalog/phyto-teint-nude-180900.html"
-      },
-      {
-        "name": "ИЛЬ ДЕ БОТЭ",
-        "url": "https://iledebeaute.ru/product/sisley-sisley-phyto-teint-nude-flyuid-tonalnyy-1n-ivory/128672/"
+        "name": "РИВ ГОШ",
+        "url": "https://rivegauche.ru/product/sisley-phyto-teint-nude-water-infused-second-skin-foundation-0c-kholodniy-svetlo-bezheviy"
       }
     ]
   },
@@ -424,11 +369,11 @@
     "shops": [
       {
         "name": "ЛЭТУАЛЬ",
-        "url": "https://www.letu.ru/product/givenchy-tonalnyi-krem-syvorotka-dlya-siyaniya-i-sovershenstva-kozhi-litsa-prisme-libre-glow-serum-foundation/173500492/sku/189300636"
+        "url": "https://www.letu.ru/product/givenchy-tonalnyi-krem-syvorotka-dlya-siyaniya-i-sovershenstva-kozhi-litsa-prisme-libre-glow-serum-foundation/173500492/sku/189300633"
       },
       {
         "name": "РИВ ГОШ",
-        "url": "https://rivegauche.ru/product/givenchy-prisme-libre-glow-serum-foundation-15-c"
+        "url": "https://rivegauche.ru/product/givenchy-prisme-libre-glow-serum-foundation-2-n"
       }
     ]
   },
@@ -450,12 +395,12 @@
     ],
     "shops": [
       {
-        "name": "РИВ ГОШ",
-        "url": "https://rivegauche.ru/product/lic-soft-velvet-foundation-04o"
+        "name": "ЛЭТУАЛЬ",
+        "url": "https://www.letu.ru/product/lic-krem-tonalnyi-soft-velvet/152700139"
       },
       {
-        "name": "Яндекс Маркет",
-        "url": "https://market.yandex.ru/card/lic-tonalnyy-krem-soft-velvet-foundation-32-ml-02r-naturalnyy-bezhevyy-s-rozovym-podtonom/4863522185"
+        "name": "РИВ ГОШ",
+        "url": "https://rivegauche.ru/product/lic-soft-velvet-foundation-02y"
       }
     ]
   },
@@ -477,12 +422,12 @@
     ],
     "shops": [
       {
-        "name": "Ruquen",
-        "url": "https://ruquen.ru/product/tonalnoe-sredstvo-clinique-even-better-clinical-clinique"
+        "name": "РИВ ГОШ",
+        "url": "https://rivegauche.ru/product/clinique-even-better-clinical-serum-foundation-spf-20-cn-20-fair"
       },
       {
-        "name": "Ozon",
-        "url": "https://www.ozon.ru/product/clinique-tonalnyy-krem-dlya-litsa-even-better-clinical-serum-foundation-spf-20-ton-cn-28-ivory-30-ml-2916829610/"
+        "name": "ЛЭТУАЛЬ",
+        "url": "https://www.letu.ru/product/clinique-tonalnyi-krem-even-better-clinical/98100003/sku/112600014"
       }
     ]
   },
@@ -506,10 +451,6 @@
       {
         "name": "РИВ ГОШ",
         "url": "https://rivegauche.ru/product/guerlain-terracotta-le-teint-natural-perfection-foundation-24h-wear-no-transfer-1c-1c-kholodniy"
-      },
-      {
-        "name": "Ozon",
-        "url": "https://www.ozon.ru/product/zhidkaya-tonalnaya-osnova-dlya-estestvennogo-vida-guerlain-terracotta-le-teint-ottenok-1n-neutral-1728104168/"
       }
     ]
   },
@@ -531,12 +472,8 @@
     ],
     "shops": [
       {
-        "name": "Elian Russia",
-        "url": "https://elianrussia.com/products/silk-obsession-foundation-101677"
-      },
-      {
-        "name": "Ozon",
-        "url": "https://www.ozon.ru/product/tonalnoe-sredstvo-dlya-litsa-elian-russia-silk-obsession-mattifying-foundation-2012555600/"
+        "name": "ЛЭТУАЛЬ",
+        "url": "https://www.letu.ru/product/elian-tonalnoe-sredstvo-silk-obsession-foundation-s-satinovym-finishem/132401224/sku/147801741"
       }
     ]
   },
@@ -559,11 +496,7 @@
     "shops": [
       {
         "name": "ЛЭТУАЛЬ",
-        "url": "https://www.letu.ru/product/l-oreal-paris-tonalnyi-krem-alliance-perfect-sovershennoe-sliyanie-vyravnivayushchii-i-uvlazhnyayushchii/3288/sku/43646"
-      },
-      {
-        "name": "Яндекс Маркет",
-        "url": "https://market.yandex.ru/card/tonalnyy-krem-accord-parfait/103766261447"
+        "url": "https://www.letu.ru/product/l-oreal-paris-tonalnyi-krem-alliance-perfect-sovershennoe-sliyanie-vyravnivayushchii-i-uvlazhnyayushchii/3288/sku/34249"
       }
     ]
   },
@@ -586,7 +519,7 @@
     "shops": [
       {
         "name": "Золотое Яблоко",
-        "url": "https://goldapple.ru/19000216166-velvet-cover"
+        "url": "https://goldapple.ru/19000295773-velvet-cover"
       }
     ]
   },
@@ -640,12 +573,8 @@
     ],
     "shops": [
       {
-        "name": "ЛЭТУАЛЬ",
-        "url": "https://www.letu.ru/product/shiseido-ustoichivoe-tonalnoe-sredstvo-dlya-svezhego-sovershennogo-tona-spf-30-syncro-skin-self-refreshing-foundation/173400330/sku/189200401"
-      },
-      {
-        "name": "Ozon",
-        "url": "https://www.ozon.ru/product/tonalnyy-krem-shiseido-synchro-skin-self-refreshing-foundation-30-ml-4671329242/"
+        "name": "РИВ ГОШ",
+        "url": "https://rivegauche.ru/product/shiseido-synchro-skin-self-refreshing-foundation-spf-30-120-ivory"
       }
     ]
   },
@@ -667,8 +596,8 @@
     ],
     "shops": [
       {
-        "name": "Ozon",
-        "url": "https://www.ozon.ru/product/erborian-super-bb-krem-dlya-litsa-15-ml-01-svetlyy-711403372/"
+        "name": "ЛЭТУАЛЬ",
+        "url": "https://www.letu.ru/product/erborian-super-bb-krem-dlya-litsa/128801174/sku/144200743"
       }
     ]
   },
@@ -690,12 +619,8 @@
     ],
     "shops": [
       {
-        "name": "Manly PRO",
-        "url": "https://www.manlycosmetics.ru/catalog/tonalnyy-krem-enchanted-skin-1139/"
-      },
-      {
-        "name": "Яндекс Маркет",
-        "url": "https://market.yandex.ru/card/manly-pro-tonalnyy-krem-enchanted-skin-to30/102800685393"
+        "name": "Золотое Яблоко",
+        "url": "https://goldapple.ru/19000201947-enchanted-skin"
       }
     ]
   },
@@ -717,16 +642,12 @@
     ],
     "shops": [
       {
-        "name": "Kevyn Aucoin",
-        "url": "https://kevynaucoinbeauty.ru/products/face/the-etherealist-skin-illuminating-foundation-podsvechivayushchaya-tonalnaya-osnova-dlya-makiyazha/"
+        "name": "РИВ ГОШ",
+        "url": "https://rivegauche.ru/product/tonalnyy-krem-kevyn-aucoin-the-etherealist-skin-illuminating-9"
       },
       {
         "name": "Золотое Яблоко",
         "url": "https://goldapple.ru/14091300014-the-etherealist-skin-illuminating-foundation"
-      },
-      {
-        "name": "Яндекс Маркет",
-        "url": "https://market.yandex.ru/card/kevyn-aucoin-podsvechivayushchaya-tonalnaya-osnova-the-etherealist-skin-illuminating-foundation-light-ef-01/103201795595"
       }
     ]
   },
@@ -748,12 +669,8 @@
     ],
     "shops": [
       {
-        "name": "Яндекс Маркет",
-        "url": "https://market.yandex.ru/card/tonalnyy-krem-dior-forever-skin-glow-ottenok-25n-neutral/102875011499"
-      },
-      {
-        "name": "Ruquen",
-        "url": "https://ruquen.ru/product/tonalnoe-sredstvo-dior-forever-skin-glow-dior"
+        "name": "ЛЭТУАЛЬ",
+        "url": "https://www.letu.ru/product/dior-forever-skin-glow-spf-20-pa-tonalnyi-krem-dlya-litsa/114000099/sku/128600177"
       }
     ]
   },
@@ -774,6 +691,10 @@
       ]
     ],
     "shops": [
+      {
+        "name": "РИВ ГОШ",
+        "url": "https://rivegauche.ru/product/clarins-skin-illusion-spf-15-108-5"
+      },
       {
         "name": "Золотое Яблоко",
         "url": "https://goldapple.ru/19000359930-skin-illusion"
@@ -798,12 +719,12 @@
     ],
     "shops": [
       {
-        "name": "Яндекс Маркет",
-        "url": "https://market.yandex.ru/offers/physicians-formula-tonalnoe-sredstvo-the-healthy-foundation-spf-20/497546176"
+        "name": "ЛЭТУАЛЬ",
+        "url": "https://www.letu.ru/product/physicians-formula-tonalnaya-osnova-the-healthy-foundation/124300064/sku/139600077"
       },
       {
-        "name": "Ozon",
-        "url": "https://www.ozon.ru/product/physicians-formula-tonalnaya-osnova-the-healthy-foundation-ton-sredniy-neytralnyy-30ml-3005535914/"
+        "name": "РИВ ГОШ",
+        "url": "https://rivegauche.ru/product/physicians-formula-the-healthy-foundation-spf-20-svetlo-kholodniy"
       }
     ]
   },
@@ -826,11 +747,7 @@
     "shops": [
       {
         "name": "ЛЭТУАЛЬ",
-        "url": "https://www.letu.ru/product/nars-tonalnaya-osnova-light-reflecting-foundation/124400905/sku/193106012"
-      },
-      {
-        "name": "Ozon",
-        "url": "https://www.ozon.ru/product/nars-svetootrazhayushchee-tonalnoe-sredstvo-light-reflecting-foundation-gobi-30-ml-ton-4-2107190784/"
+        "url": "https://www.letu.ru/product/nars-tonalnaya-osnova-light-reflecting-foundation/124400905/sku/139701233"
       }
     ]
   },
@@ -852,8 +769,12 @@
     ],
     "shops": [
       {
-        "name": "Яндекс Маркет",
-        "url": "https://market.yandex.ru/card/bb-krem-dr-jart-premium-beauty-balm-02-light-medium-medium-40-ml/6112187087"
+        "name": "ЛЭТУАЛЬ",
+        "url": "https://www.letu.ru/product/dr-jart-bb-krem-dlya-litsa-spf-50-premium-beauty-balm/148101219/sku/163401796"
+      },
+      {
+        "name": "РИВ ГОШ",
+        "url": "https://rivegauche.ru/product/dr-jart-premium-beauty-balm-spf-50-1-fair-light"
       }
     ]
   },
@@ -875,8 +796,8 @@
     ],
     "shops": [
       {
-        "name": "Яндекс Маркет",
-        "url": "https://market.yandex.ru/card/lancome-tonalnyy-krem-teint-miracle-ottenok-04-beige-nature/103108066286"
+        "name": "ЛЭТУАЛЬ",
+        "url": "https://www.letu.ru/product/lancome-uvlazhnyayushchii-tonalnyi-krem-teint-miracle-spf-15/153700139/sku/175200288"
       }
     ]
   },
@@ -898,12 +819,12 @@
     ],
     "shops": [
       {
-        "name": "ЛЭТУАЛЬ",
-        "url": "https://www.letu.ru/product/yves-saint-laurent-tonalnyi-krem-all-hours-glow-foundation/176204029/sku/192500156"
+        "name": "РИВ ГОШ",
+        "url": "https://rivegauche.ru/product/tonalnyy-krem-yves-saint-laurent-all-hours-foundation-glow-3"
       },
       {
-        "name": "Ruquen",
-        "url": "https://ruquen.ru/product/tonalnoe-sredstvo-yves-saint-laurent-all-hours-glow-yves-saint-laurent"
+        "name": "ЛЭТУАЛЬ",
+        "url": "https://www.letu.ru/product/yves-saint-laurent-tonalnyi-krem-all-hours-glow-foundation/176204029/sku/192004262"
       }
     ]
   },
@@ -920,12 +841,8 @@
     ],
     "shops": [
       {
-        "name": "MAC",
-        "url": "https://www.mac-cosmetics.ru/product/13847/37094/-Studio-Waterweight-SPF-30-Foundation"
-      },
-      {
-        "name": "BOSCO",
-        "url": "https://www.bosco.ru/product/tonal-naja-osnova-studio-waterweight-foundation-spf-30-767355/"
+        "name": "РИВ ГОШ",
+        "url": "https://rivegauche.ru/product/mac-studio-waterweight-spf-30-foundation-nw22"
       }
     ]
   },
@@ -942,12 +859,8 @@
     ],
     "shops": [
       {
-        "name": "Подружка",
-        "url": "https://www.podrygka.ru/catalog/makiyazh/litso/tonalnye_sredstva/200324-krem-tonalnyy-dlya-litsa-eveline-liquid-control-ton-10-zhidkiy/"
-      },
-      {
-        "name": "Яндекс Маркет",
-        "url": "https://market.yandex.ru/card/eveline-tonalnaya-osnova-zhidkaya-innovatsionnaya-liquid-control-32-ml-030/103453283676"
+        "name": "Золотое Яблоко",
+        "url": "https://goldapple.ru/3983200001-liquid-control"
       }
     ]
   },
@@ -964,12 +877,8 @@
     ],
     "shops": [
       {
-        "name": "VisageHall",
-        "url": "https://visagehall.ru/catalog/makiyazh/litso/tonalnye-sredstva/tonalnyy-kremflyuid-aqua-veil-hyaluron-complex.00299276/1127043/"
-      },
-      {
-        "name": "Яндекс Маркет",
-        "url": "https://market.yandex.ru/card/tonalnyy-krem-flyuid-dlya-litsa-luxvisage-aqua-veil-hyaluron-complex-120/5978579821"
+        "name": "Золотое Яблоко",
+        "url": "https://goldapple.ru/19000398640-aqua-veil-hyaluron-complex"
       }
     ]
   },
@@ -986,12 +895,8 @@
     ],
     "shops": [
       {
-        "name": "ЛЭТУАЛЬ",
-        "url": "https://www.letu.ru/product/vivienne-sabo-tonalnyi-krem-s-naturalnym-blyur-effektom-shaka-shaka/91700198/sku/106100411"
-      },
-      {
-        "name": "Яндекс Маркет",
-        "url": "https://market.yandex.ru/card/tonalnyy-krem-shakefoundation/103581552766"
+        "name": "РИВ ГОШ",
+        "url": "https://rivegauche.ru/product/vivienne-sabo-shake-foundation-soft-blur-effect-2-bezheviy"
       }
     ]
   },
@@ -1008,12 +913,16 @@
     ],
     "shops": [
       {
+        "name": "РИВ ГОШ",
+        "url": "https://rivegauche.ru/product/tonalnyy-krem-yves-saint-laurent-all-hours-foundation-33"
+      },
+      {
         "name": "ЛЭТУАЛЬ",
         "url": "https://www.letu.ru/product/yves-saint-laurent-tonalnoe-sredstvo-all-hours-foundation/154500390/sku/169900643"
       },
       {
-        "name": "Яндекс Маркет",
-        "url": "https://market.yandex.ru/card/ysl-all-hours-foundation-lw9-tonalnoye-sredstvo-spf39/5670170147"
+        "name": "Золотое Яблоко",
+        "url": "https://goldapple.ru/14078200002-encre-de-peau-all-hours-foundation"
       }
     ]
   },
@@ -1030,8 +939,8 @@
     ],
     "shops": [
       {
-        "name": "Ozon",
-        "url": "https://www.ozon.ru/product/clinique-korrektiruyushchiy-tonalnyy-krem-dlya-litsa-even-better-makeup-spf-15-ton-cn-02-breeze-2916829809/"
+        "name": "РИВ ГОШ",
+        "url": "https://rivegauche.ru/product/clinique-even-better-makeup-spf15-01-alabaster"
       }
     ]
   },
@@ -1048,12 +957,12 @@
     ],
     "shops": [
       {
-        "name": "М.Косметик",
-        "url": "https://cosmetic.magnit.ru/product/1000381935-influence_tonalnaya_osnova_matiruyushchaya_inf21011001_25ml_plastikovyy_konteyner_6_288"
+        "name": "ЛЭТУАЛЬ",
+        "url": "https://www.letu.ru/product/influence-beauty-tonalnaya-osnova-skinnovation-i-matte-matiruyushchaya/110200001"
       },
       {
-        "name": "Яндекс Маркет",
-        "url": "https://market.yandex.ru/card/tonalnaya-osnova-influence-beauty-skinnovation-matte-matiruyushchaya-ton-01-25-ml/102160198135"
+        "name": "РИВ ГОШ",
+        "url": "https://rivegauche.ru/product/influence-beauty-skinnovation-matte-mattifying-foundation-2-svetlo-bezheviy"
       }
     ]
   },
@@ -1070,12 +979,12 @@
     ],
     "shops": [
       {
-        "name": "Make4Make",
-        "url": "https://make4make.ru/makiyazh/makiyazh-lica/tonalnye-sredstva/tonalnyj-krem-cover-face-25-ml-art-visage"
+        "name": "РИВ ГОШ",
+        "url": "https://rivegauche.ru/product/art-visage-cover-face-skin-foundation-201-slonovaya-kost"
       },
       {
-        "name": "VisageHall",
-        "url": "https://visagehall.ru/catalog/makiyazh/litso/tonalnye-sredstva/tonalnyy-krem-cover-face.00191815/"
+        "name": "ЛЭТУАЛЬ",
+        "url": "https://www.letu.ru/product/art-visage-tonalnyi-krem-cover-face-skin-foundation/175300131"
       }
     ]
   },
@@ -1092,8 +1001,16 @@
     ],
     "shops": [
       {
-        "name": "Ruquen",
-        "url": "https://ruquen.ru/product/tonalnoe-sredstvo-lancome-teint-idole-ultra-wear-lancome"
+        "name": "РИВ ГОШ",
+        "url": "https://rivegauche.ru/product/fond-teint-idole-ultra-wear-lancome-8"
+      },
+      {
+        "name": "ЛЭТУАЛЬ",
+        "url": "https://www.letu.ru/product/lancome-stoikii-tonalnyi-krem-s-matovym-finishem-teint-idole-ultra-wear-spf15/173500387/sku/189300508"
+      },
+      {
+        "name": "Золотое Яблоко",
+        "url": "https://goldapple.ru/14075500020-teint-idole-ultra-wear-spf15"
       }
     ]
   },
@@ -1111,7 +1028,7 @@
     "shops": [
       {
         "name": "ЛЭТУАЛЬ",
-        "url": "https://www.letu.ru/product/dolce-gabbana-stoikii-matovyi-tonalnyi-krem-everlast-foundation-spf20-pa-/161000609/sku/176700745"
+        "url": "https://www.letu.ru/product/dolce-gabbana-stoikii-matovyi-tonalnyi-krem-everlast-foundation-spf20-pa-/161000609/sku/176700734"
       }
     ]
   },
@@ -1128,12 +1045,8 @@
     ],
     "shops": [
       {
-        "name": "Sisley",
-        "url": "https://www.sisley-paris.ru/catalog/phyto-teint-perfection-180631.html"
-      },
-      {
-        "name": "ЦУМ",
-        "url": "https://www.tsum.ru/product/he00873066-ustoichivyi-tonalnyi-fitokrem-phyto-teint-perfection-ottenok-3w2-30ml-sisley-3w2/"
+        "name": "ЛЭТУАЛЬ",
+        "url": "https://www.letu.ru/product/sisley-ustoichivyi-tonalnyi-fitokrem-phyto-teint-perfection-foundation/176500141"
       }
     ]
   },
@@ -1150,8 +1063,8 @@
     ],
     "shops": [
       {
-        "name": "Яндекс Маркет",
-        "url": "https://market.yandex.ru/card/kiko-milano-tonalnoye-sredstvo-i-konsiler-2-v-1-full-coverage/103497807949"
+        "name": "Золотое Яблоко",
+        "url": "https://goldapple.ru/19000039931-full-coverage-2-in-1-foundation-concealer"
       }
     ]
   },
@@ -1214,12 +1127,8 @@
     "recommendation": "Используйте Erborian CC Red Correct, чтобы визуально нейтрализовать покраснения, в том числе при куперозе и розацеа.",
     "shops": [
       {
-        "name": "Erborian",
-        "url": "https://www.erborian.ru/catalog/cc-kremy/cc_red_korrektiruyushchiy_krem_dlya_litsa_40_ml/"
-      },
-      {
-        "name": "Ozon",
-        "url": "https://www.ozon.ru/product/erborian-cc-red-correct-krem-dlya-litsa-korrektiruyushchiy-45-ml-242402075/"
+        "name": "РИВ ГОШ",
+        "url": "https://rivegauche.ru/product/erborian-cc-red-correct-redness-corrector-spf-25"
       }
     ]
   },
@@ -1269,10 +1178,6 @@
       {
         "name": "Золотое Яблоко",
         "url": "https://goldapple.ru/9400500011-cc-dull"
-      },
-      {
-        "name": "Яндекс Маркет",
-        "url": "https://market.yandex.ru/card/krem-dlya-litsa-tonalnyy-erborian-erborian-cc-dull-correct-korrektiruyushchiy-krem-dlya-litsa-45-ml/5745467984"
       }
     ]
   }
