@@ -144,7 +144,12 @@
         1
       ]
     ],
-    "shops": []
+    "shops": [
+      {
+        "name": "Jane Iredale",
+        "url": "https://www.jane-iredale.ru/janeiredale/HydroPure_Tinted_Serum_ot/"
+      }
+    ]
   },
   {
     "id": "foundation-009",
@@ -175,7 +180,12 @@
         1
       ]
     ],
-    "shops": []
+    "shops": [
+      {
+        "name": "Korolkova",
+        "url": "https://korolkovabeauty.com/product/uvlazhnyayuschij-tonalnyj-vv-krem-basic/"
+      }
+    ]
   },
   {
     "id": "foundation-011",
@@ -232,7 +242,16 @@
         1
       ]
     ],
-    "shops": []
+    "shops": [
+      {
+        "name": "Paese",
+        "url": "https://www.paeserussia.com/kollektsii/dlya-litsa/tonalnyy-krem/tonalnyy-dd-cream-zashchitnyy-dnevnoy-paese/"
+      },
+      {
+        "name": "РИВ ГОШ на Яндекс Маркете",
+        "url": "https://market.yandex.ru/card/paese-tonalnyy-krem-dlya-litsa-dd-cream-zashchitnyy-dnevnoy-30-ml-1n/102034341199"
+      }
+    ]
   },
   {
     "id": "foundation-014",
